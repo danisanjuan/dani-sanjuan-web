@@ -29,23 +29,23 @@
 
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Dani Sanjuán",
-  "url": "https://danisanjuan.com/",
-  "image": "https://danisanjuan.com/og-image.jpg",
-  "jobTitle": "Fisioterapeuta y profesor de anatomía",
-  "worksFor": [
-    { "@type": "CollegeOrUniversity", "name": "Universidad San Jorge" },
-    { "@type": "CollegeOrUniversity", "name": "Universitat de Lleida" }
-  ],
-  "sameAs": [
-    "https://www.instagram.com/pildorasanatomicas/",
-    "https://www.youtube.com/@Pildorasanatomicas",
-    "https://pildorasanatomicas.es",
-    "https://orcid.org/0000-0001-6423-2319",
-    "https://www.linkedin.com/in/danielsanjuansanchez/"
-  ]
+"@context": "https://schema.org",
+"@type": "Person",
+"name": "Dani Sanjuán",
+"url": "https://danisanjuan.com/",
+"image": "https://danisanjuan.com/og-image.jpg",
+"jobTitle": "Fisioterapeuta y profesor de anatomía",
+"worksFor": [
+{ "@type": "CollegeOrUniversity", "name": "Universidad San Jorge" },
+{ "@type": "CollegeOrUniversity", "name": "Universitat de Lleida" }
+],
+"sameAs": [
+"https://www.instagram.com/pildorasanatomicas/",
+"https://www.youtube.com/@Pildorasanatomicas",
+"https://pildorasanatomicas.es",
+"https://orcid.org/0000-0001-6423-2319",
+"https://www.linkedin.com/in/danielsanjuansanchez/"
+]
 }
 </script>
 
@@ -53,285 +53,285 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=Work+Sans:wght@300;400;500;600;700&display=swap">
 <style>
-  :root {
-    --cream: #f1ece0;
-    --stone: #ddd5c2;
-    --ink: #15130f;
-    --line-on-cream: rgba(21, 19, 15, 0.16);
-    --line-on-ink: rgba(241, 236, 224, 0.2);
-    --muted-on-cream: #5c5648;
-    --muted-on-ink: rgba(241, 236, 224, 0.64);
-    --accent: #a6482a;
-    --accent-tint: #dd9463;
-    color-scheme: light;
-    padding-top: env(safe-area-inset-top, 0px);
-    padding-bottom: env(safe-area-inset-bottom, 0px);
-  }
+:root {
+--cream: #f1ece0;
+--stone: #ddd5c2;
+--ink: #15130f;
+--line-on-cream: rgba(21, 19, 15, 0.16);
+--line-on-ink: rgba(241, 236, 224, 0.2);
+--muted-on-cream: #5c5648;
+--muted-on-ink: rgba(241, 236, 224, 0.64);
+--accent: #a6482a;
+--accent-tint: #dd9463;
+color-scheme: light;
+padding-top: env(safe-area-inset-top, 0px);
+padding-bottom: env(safe-area-inset-bottom, 0px);
+}
 
-  * { box-sizing: border-box; }
+* { box-sizing: border-box; }
 
-  body {
-    margin: 0;
-    background: var(--cream);
-    color: var(--ink);
-    font-family: "Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-weight: 400;
-    line-height: 1.5;
-    -webkit-font-smoothing: antialiased;
-  }
+body {
+margin: 0;
+background: var(--cream);
+color: var(--ink);
+font-family: "Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+font-weight: 400;
+line-height: 1.5;
+-webkit-font-smoothing: antialiased;
+}
 
-  img { max-width: 100%; }
-  [hidden] { display: none !important; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
 
-  .wrap { max-width: 1120px; margin: 0 auto; padding-inline: 24px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-inline: 24px; }
 
-  .display { font-family: "Archivo Black", "Arial Black", sans-serif; font-weight: 400; }
+.display { font-family: "Archivo Black", "Arial Black", sans-serif; font-weight: 400; }
 
-  .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; letter-spacing: 0.08em; text-transform: uppercase; }
+.mono { font-family: "IBM Plex Mono", ui-monospace, monospace; letter-spacing: 0.08em; text-transform: uppercase; }
 
-  a { color: inherit; }
-  a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
-  .arrow { display: inline-block; transition: transform 0.15s ease; }
-  a:hover .arrow { transform: translate(2px, -2px); }
+.arrow { display: inline-block; transition: transform 0.15s ease; }
+a:hover .arrow { transform: translate(2px, -2px); }
 
-  /* ---------- Nav ---------- */
+/* ---------- Nav ---------- */
 
-  nav.topnav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 10; background: var(--cream); border-bottom: 1px solid var(--line-on-cream); }
-  nav.topnav .wrap { display: flex; align-items: center; justify-content: space-between; padding-block: 20px; gap: 16px; }
-  .nav-mark { font-size: 0.92rem; letter-spacing: 0.14em; color: var(--ink); text-decoration: none; white-space: nowrap; }
-  .nav-links { display: flex; gap: 28px; font-size: 0.92rem; font-weight: 500; flex-wrap: wrap; }
-  .nav-links a { text-decoration: none; }
-  .nav-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+nav.topnav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 10; background: var(--cream); border-bottom: 1px solid var(--line-on-cream); }
+nav.topnav .wrap { display: flex; align-items: center; justify-content: space-between; padding-block: 20px; gap: 16px; }
+.nav-mark { font-size: 0.92rem; letter-spacing: 0.14em; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.nav-links { display: flex; gap: 28px; font-size: 0.92rem; font-weight: 500; flex-wrap: wrap; }
+.nav-links a { text-decoration: none; }
+.nav-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
-  /* ---------- Hero ---------- */
+/* ---------- Hero ---------- */
 
-  header.hero { padding-block: clamp(48px, 8vh, 84px) clamp(56px, 9vh, 96px); }
-  .hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: clamp(32px, 5vw, 64px); align-items: center; }
+header.hero { padding-block: clamp(48px, 8vh, 84px) clamp(56px, 9vh, 96px); }
+.hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: clamp(32px, 5vw, 64px); align-items: center; }
 
-  @media (max-width: 760px) {
-    .hero .wrap { grid-template-columns: 1fr; }
-    .hero-photo { order: -1; max-width: 320px; margin-inline: auto; }
-  }
+@media (max-width: 760px) {
+.hero .wrap { grid-template-columns: 1fr; }
+.hero-photo { order: -1; max-width: 320px; margin-inline: auto; }
+}
 
-  h1.headline { font-size: clamp(2.6rem, 6.4vw, 4.4rem); line-height: 1.02; margin: 0 0 26px; text-wrap: balance; }
-  p.lede { font-size: clamp(1.02rem, 2vw, 1.15rem); color: var(--muted-on-cream); max-width: 48ch; margin: 0 0 30px; }
-  .cta-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.98rem; text-decoration: none; border-bottom: 2px solid var(--accent); padding-bottom: 4px; color: var(--ink); }
+h1.headline { font-size: clamp(2.6rem, 6.4vw, 4.4rem); line-height: 1.02; margin: 0 0 26px; text-wrap: balance; }
+p.lede { font-size: clamp(1.02rem, 2vw, 1.15rem); color: var(--muted-on-cream); max-width: 48ch; margin: 0 0 30px; }
+.cta-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.98rem; text-decoration: none; border-bottom: 2px solid var(--accent); padding-bottom: 4px; color: var(--ink); }
 
-  .hero-photo { aspect-ratio: 3 / 4; border-radius: 4px; overflow: hidden; background: var(--ink); border: 1px solid var(--line-on-cream); }
-  .hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-photo { aspect-ratio: 3 / 4; border-radius: 4px; overflow: hidden; background: var(--ink); border: 1px solid var(--line-on-cream); }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-  /* ---------- Sections ---------- */
+/* ---------- Sections ---------- */
 
-  main { padding-bottom: clamp(56px, 9vh, 96px); }
-  .section-head { padding-block: clamp(28px, 5vh, 44px) 28px; }
-  .section-head h2 { font-size: clamp(1.9rem, 4.2vw, 2.6rem); margin: 0; text-wrap: balance; }
+main { padding-bottom: clamp(56px, 9vh, 96px); }
+.section-head { padding-block: clamp(28px, 5vh, 44px) 28px; }
+.section-head h2 { font-size: clamp(1.9rem, 4.2vw, 2.6rem); margin: 0; text-wrap: balance; }
 
-  .card-top { display: flex; justify-content: space-between; font-size: 0.76rem; color: var(--accent); margin-bottom: clamp(20px, 4vw, 32px); }
+.card-top { display: flex; justify-content: space-between; font-size: 0.76rem; color: var(--accent); margin-bottom: clamp(20px, 4vw, 32px); }
 
-  /* Anchor — 01 */
-  a.featured { display: block; background: var(--ink); color: var(--cream); border-radius: 4px; padding: clamp(24px, 4vw, 40px); margin-bottom: 16px; text-decoration: none; }
-  a.featured .card-top { color: var(--accent-tint); }
-  .featured .wordmark { font-size: clamp(2.4rem, 8vw, 5rem); line-height: 0.98; margin: 0 0 clamp(24px, 4vw, 36px); text-wrap: balance; }
-  .featured .split { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px; align-items: end; }
-  @media (max-width: 700px) { .featured .split { grid-template-columns: 1fr; } }
-  .featured .split h3 { font-size: clamp(1.3rem, 2.6vw, 1.6rem); margin: 0; line-height: 1.1; text-wrap: balance; }
-  .featured .split p { margin: 0 0 16px; font-size: 0.98rem; max-width: 46ch; color: var(--muted-on-ink); }
-  .featured .cta-link { border-color: var(--accent-tint); color: var(--cream); }
+/* Anchor — 01 */
+a.featured { display: block; background: var(--ink); color: var(--cream); border-radius: 4px; padding: clamp(24px, 4vw, 40px); margin-bottom: 16px; text-decoration: none; }
+a.featured .card-top { color: var(--accent-tint); }
+.featured .wordmark { font-size: clamp(2.4rem, 8vw, 5rem); line-height: 0.98; margin: 0 0 clamp(24px, 4vw, 36px); text-wrap: balance; }
+.featured .split { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px; align-items: end; }
+@media (max-width: 700px) { .featured .split { grid-template-columns: 1fr; } }
+.featured .split h3 { font-size: clamp(1.3rem, 2.6vw, 1.6rem); margin: 0; line-height: 1.1; text-wrap: balance; }
+.featured .split p { margin: 0 0 16px; font-size: 0.98rem; max-width: 46ch; color: var(--muted-on-ink); }
+.featured .cta-link { border-color: var(--accent-tint); color: var(--cream); }
 
-  /* Elevated — 02, docencia */
-  .elevated { background: var(--stone); border-radius: 4px; padding: clamp(28px, 5vw, 48px); margin-bottom: 16px; }
-  .elevated h3 { font-size: clamp(1.7rem, 4vw, 2.3rem); margin: 0 0 16px; max-width: 20ch; text-wrap: balance; }
-  .elevated p { font-size: 1.02rem; max-width: 56ch; color: var(--muted-on-cream); margin: 0 0 20px; }
-  .elevated .cta-link { border-color: var(--accent); }
+/* Elevated — 02, docencia */
+.elevated { background: var(--stone); border-radius: 4px; padding: clamp(28px, 5vw, 48px); margin-bottom: 16px; }
+.elevated h3 { font-size: clamp(1.7rem, 4vw, 2.3rem); margin: 0 0 16px; max-width: 20ch; text-wrap: balance; }
+.elevated p { font-size: 1.02rem; max-width: 56ch; color: var(--muted-on-cream); margin: 0 0 20px; }
+.elevated .cta-link { border-color: var(--accent); }
 
-  /* Grid — 03, 04 */
-  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+/* Grid — 03, 04 */
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+@media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
 
-  .card { display: flex; flex-direction: column; border-radius: 4px; padding: 24px; text-decoration: none; min-height: 260px; }
-  .card h3 { font-size: clamp(1.4rem, 3vw, 1.7rem); line-height: 1.08; margin: 0 0 12px; text-wrap: balance; }
-  .card p { font-size: 0.94rem; margin: 0 0 auto; max-width: 36ch; }
-  .card .cta-link { margin-top: 24px; align-self: flex-start; }
+.card { display: flex; flex-direction: column; border-radius: 4px; padding: 24px; text-decoration: none; min-height: 260px; }
+.card h3 { font-size: clamp(1.4rem, 3vw, 1.7rem); line-height: 1.08; margin: 0 0 12px; text-wrap: balance; }
+.card p { font-size: 0.94rem; margin: 0 0 auto; max-width: 36ch; }
+.card .cta-link { margin-top: 24px; align-self: flex-start; }
 
-  .tone-outline { background: var(--cream); color: var(--ink); border: 1px solid var(--line-on-cream); }
-  .tone-outline .cta-link { border-color: var(--accent); }
+.tone-outline { background: var(--cream); color: var(--ink); border: 1px solid var(--line-on-cream); }
+.tone-outline .cta-link { border-color: var(--accent); }
 
-  .tone-ink { background: var(--ink); color: var(--cream); }
-  .tone-ink p { color: var(--muted-on-ink); }
-  .tone-ink .card-top { color: var(--accent-tint); }
-  .tone-ink .cta-link { border-color: var(--accent-tint); color: var(--cream); }
+.tone-ink { background: var(--ink); color: var(--cream); }
+.tone-ink p { color: var(--muted-on-ink); }
+.tone-ink .card-top { color: var(--accent-tint); }
+.tone-ink .cta-link { border-color: var(--accent-tint); color: var(--cream); }
 
-  /* ---------- Sobre mí ---------- */
+/* ---------- Sobre mí ---------- */
 
-  section.about { background: var(--stone); color: var(--ink); padding-block: clamp(56px, 9vh, 96px); }
-  section.about .mono { color: var(--accent); display: block; margin-bottom: 20px; }
-  section.about h2 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.05; margin: 0 0 clamp(32px, 6vh, 56px); text-wrap: balance; max-width: 20ch; }
-  .about-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
-  @media (max-width: 700px) { .about-cols { grid-template-columns: 1fr; } }
-  .about-cols p { margin: 0; color: var(--muted-on-cream); font-size: 1.02rem; max-width: 40ch; }
+section.about { background: var(--stone); color: var(--ink); padding-block: clamp(56px, 9vh, 96px); }
+section.about .mono { color: var(--accent); display: block; margin-bottom: 20px; }
+section.about h2 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.05; margin: 0 0 clamp(32px, 6vh, 56px); text-wrap: balance; max-width: 20ch; }
+.about-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+@media (max-width: 700px) { .about-cols { grid-template-columns: 1fr; } }
+.about-cols p { margin: 0; color: var(--muted-on-cream); font-size: 1.02rem; max-width: 40ch; }
 
-  /* ---------- Redes ---------- */
+/* ---------- Redes ---------- */
 
-  section.contact { padding-block: clamp(56px, 9vh, 96px); }
-  .contact-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: clamp(24px, 5vh, 40px); }
-  .contact-head h2 { font-size: clamp(2rem, 5vw, 3rem); margin: 0; text-wrap: balance; }
-  .contact-head .mono { color: var(--accent); }
+section.contact { padding-block: clamp(56px, 9vh, 96px); }
+.contact-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: clamp(24px, 5vh, 40px); }
+.contact-head h2 { font-size: clamp(2rem, 5vw, 3rem); margin: 0; text-wrap: balance; }
+.contact-head .mono { color: var(--accent); }
 
-  .contact-rows { border-top: 1px solid var(--line-on-cream); }
-  .contact-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: clamp(18px, 3vh, 26px); border-bottom: 1px solid var(--line-on-cream); text-decoration: none; color: var(--ink); }
-  .contact-row .name { font-size: clamp(1.3rem, 3.4vw, 1.8rem); }
-  .contact-row .desc { color: var(--muted-on-cream); font-size: 0.94rem; text-align: right; flex-shrink: 3; }
-  .contact-row .arrow { font-size: 1.3rem; flex-shrink: 0; color: var(--accent); }
+.contact-rows { border-top: 1px solid var(--line-on-cream); }
+.contact-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: clamp(18px, 3vh, 26px); border-bottom: 1px solid var(--line-on-cream); text-decoration: none; color: var(--ink); }
+.contact-row .name { font-size: clamp(1.3rem, 3.4vw, 1.8rem); }
+.contact-row .desc { color: var(--muted-on-cream); font-size: 0.94rem; text-align: right; flex-shrink: 3; }
+.contact-row .arrow { font-size: 1.3rem; flex-shrink: 0; color: var(--accent); }
 
-  /* ---------- Footer ---------- */
+/* ---------- Footer ---------- */
 
-  footer { border-top: 1px solid var(--line-on-cream); padding-block: 22px; padding-bottom: calc(22px + env(safe-area-inset-bottom, 0px)); }
-  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.78rem; color: var(--muted-on-cream); }
+footer { border-top: 1px solid var(--line-on-cream); padding-block: 22px; padding-bottom: calc(22px + env(safe-area-inset-bottom, 0px)); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.78rem; color: var(--muted-on-cream); }
 
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
-  @media (max-width: 480px) {
-    nav.topnav .wrap { flex-wrap: wrap; row-gap: 8px; }
-    .nav-links { gap: 16px; font-size: 0.85rem; }
-  }
+@media (max-width: 480px) {
+nav.topnav .wrap { flex-wrap: wrap; row-gap: 8px; }
+.nav-links { gap: 16px; font-size: 0.85rem; }
+}
 </style>
 </head>
 <body>
 
 <nav class="topnav">
-  <div class="wrap">
-    <a class="nav-mark mono" href="#inicio">Dani Sanjuán</a>
-    <div class="nav-links">
-      <a href="#proyectos">Proyectos</a>
-      <a href="#sobre-mi">Sobre mí</a>
-      <a href="#redes">Redes</a>
-    </div>
-  </div>
+<div class="wrap">
+<a class="nav-mark mono" href="#inicio">Dani Sanjuán</a>
+<div class="nav-links">
+<a href="#proyectos">Proyectos</a>
+<a href="#sobre-mi">Sobre mí</a>
+<a href="#redes">Redes</a>
+</div>
+</div>
 </nav>
 
 <header class="hero" id="inicio">
-  <div class="wrap">
-    <div>
-      <h1 class="display headline">Enseño, trato<br>y comparto.</h1>
-      <p class="lede">
-        Soy Dani Sanjuán. Profesor de anatomía en la Universidad San Jorge y en la Universitat de Lleida,
-        fisioterapeuta, y autor de <em>Tu cuerpo no está roto</em>, que sale el 1 de octubre.
-      </p>
-      <a class="cta-link" href="#proyectos">Mis proyectos, aquí abajo <span class="arrow">↓</span></a>
-    </div>
-    <div class="hero-photo">
-      <img src="dani-sanjuan-foto.jpg" alt="Dani Sanjuán" width="900" height="1200" loading="eager">
-    </div>
-  </div>
+<div class="wrap">
+<div>
+<h1 class="display headline">Enseño, trato<br>y comparto.</h1>
+<p class="lede">
+Soy Dani Sanjuán. Profesor de anatomía en la Universidad San Jorge y en la Universitat de Lleida,
+fisioterapeuta, y autor de <em>Tu cuerpo no está roto</em>, ya a la venta.
+</p>
+<a class="cta-link" href="#proyectos">Mis proyectos, aquí abajo <span class="arrow">↓</span></a>
+</div>
+<div class="hero-photo">
+<img src="dani-sanjuan-foto.jpg" alt="Dani Sanjuán" width="900" height="1200" loading="eager">
+</div>
+</div>
 </header>
 
 <main>
-  <div class="wrap" id="proyectos">
-    <div class="section-head">
-      <h2 class="display">Esto es lo que llevo entre manos.</h2>
-    </div>
+<div class="wrap" id="proyectos">
+<div class="section-head">
+<h2 class="display">Esto es lo que llevo entre manos.</h2>
+</div>
 
-    <a class="featured" href="https://pildorasanatomicas.es" target="_blank" rel="noopener noreferrer">
-      <div class="card-top mono"><span>01</span><span>Ancla</span></div>
-      <p class="display wordmark">PÍLDORAS<br>ANATÓMICAS</p>
-      <div class="split">
-        <h3 class="display">Anatomía que se entiende de verdad.</h3>
-        <div>
-          <p>
-            Mi cuenta y mi newsletter de anatomía aplicada a la clínica: mitos, casos reales y contenido
-            pensado para estudiantes y fisioterapeutas. Es el proyecto con más recorrido de todos, y de ahí
-            nace buena parte del resto — el libro incluido.
-          </p>
-          <span class="cta-link">Ver Píldoras Anatómicas <span class="arrow">↗</span></span>
-        </div>
-      </div>
-    </a>
+<a class="featured" href="https://pildorasanatomicas.es" target="_blank" rel="noopener noreferrer">
+<div class="card-top mono"><span>01</span><span>Ancla</span></div>
+<p class="display wordmark">PÍLDORAS<br>ANATÓMICAS</p>
+<div class="split">
+<h3 class="display">Anatomía que se entiende de verdad.</h3>
+<div>
+<p>
+Mi cuenta y mi newsletter de anatomía aplicada a la clínica: mitos, casos reales y contenido
+pensado para estudiantes y fisioterapeutas. Es el proyecto con más recorrido de todos, y de ahí
+nace buena parte del resto — el libro incluido.
+</p>
+<span class="cta-link">Ver Píldoras Anatómicas <span class="arrow">↗</span></span>
+</div>
+</div>
+</a>
 
-    <div class="elevated">
-      <div class="card-top mono"><span>02</span><span>Docencia</span></div>
-      <h3 class="display">Docencia e investigación</h3>
-      <p>
-        Es mi trabajo principal: doy clases de anatomía en la Universidad San Jorge y en la Universitat de Lleida,
-        y llevo la sala de disección de la USJ. Ahora mismo estoy cerrando la tesis doctoral sobre fibromialgia —
-        la defiendo en breve.
-      </p>
-      <a class="cta-link" href="https://orcid.org/0000-0001-6423-2319" target="_blank" rel="noopener noreferrer">ORCID <span class="arrow">↗</span></a>
-    </div>
+<div class="elevated">
+<div class="card-top mono"><span>02</span><span>Docencia</span></div>
+<h3 class="display">Docencia e investigación</h3>
+<p>
+Es mi trabajo principal: doy clases de anatomía en la Universidad San Jorge y en la Universitat de Lleida,
+y llevo la sala de disección de la USJ. Ahora mismo estoy cerrando la tesis doctoral sobre fibromialgia —
+la defiendo en breve.
+</p>
+<a class="cta-link" href="https://orcid.org/0000-0001-6423-2319" target="_blank" rel="noopener noreferrer">ORCID <span class="arrow">↗</span></a>
+</div>
 
-    <div class="grid">
-      <a class="card tone-outline" href="https://www.larousse.es/libro/libros-ilustrados-practicos/tu-cuerpo-no-esta-roto-daniel-sanjuan-sanchez-9791388145063/" target="_blank" rel="noopener noreferrer">
-        <div class="card-top mono"><span>03</span><span>Libro</span></div>
-        <h3 class="display">Tu cuerpo no está roto</h3>
-        <p>Fisioterapia de andar por casa, publicado con Larousse. Sale el 1 de octubre.</p>
-        <span class="cta-link">Comprar <span class="arrow">↗</span></span>
-      </a>
+<div class="grid">
+<a class="card tone-outline" href="https://www.larousse.es/libro/libros-ilustrados-practicos/tu-cuerpo-no-esta-roto-daniel-sanjuan-sanchez-9791388145063/" target="_blank" rel="noopener noreferrer">
+<div class="card-top mono"><span>03</span><span>Libro</span></div>
+<h3 class="display">Tu cuerpo no está roto</h3>
+<p>Fisioterapia de andar por casa, publicado con Larousse. Ya a la venta.</p>
+<span class="cta-link">Comprar <span class="arrow">↗</span></span>
+</a>
 
-      <div class="card tone-ink">
-        <div class="card-top mono"><span>04</span><span>Pronto</span></div>
-        <h3 class="display">URUZ Salud y Rendimiento</h3>
-        <p>Algo nuevo se está cociendo en Zaragoza. Todavía no puedo contar mucho más.</p>
-        <span class="cta-link" style="border-bottom-color: var(--muted-on-ink); border-bottom-style: dashed; color: var(--muted-on-ink);">Muy pronto</span>
-      </div>
-    </div>
-  </div>
+<a class="card tone-ink" href="https://www.uruz.es" target="_blank" rel="noopener noreferrer">
+<div class="card-top mono"><span>04</span><span>Activo</span></div>
+<h3 class="display">URUZ Salud y Rendimiento</h3>
+<p>Fisioterapia y rendimiento, bajo un mismo techo, en Zaragoza.</p>
+<span class="cta-link">Visitar URUZ <span class="arrow">↗</span></span>
+</a>
+</div>
+</div>
 
-  <section class="about" id="sobre-mi">
-    <div class="wrap">
-      <span class="mono">/ Sobre mí</span>
-      <h2 class="display">El cuerpo es el hilo que conecta todo esto.</h2>
-      <div class="about-cols">
-        <p>
-          Me formé en la Universitat de Lleida y hoy reparto el tiempo entre la clínica, las aulas de la USJ y la
-          UdL, y la sala de disección. Trabajo siempre desde lo biopsicosocial, y digo solo lo que la evidencia
-          respalda — también cuando lo cómodo sería simplificar.
-        </p>
-        <p>
-          De ahí salen los demás proyectos, no al revés. Cuando no estoy con esto, normalmente ando entrenando
-          para alguna prueba de resistencia.
-        </p>
-      </div>
-    </div>
-  </section>
+<section class="about" id="sobre-mi">
+<div class="wrap">
+<span class="mono">/ Sobre mý</span>
+<h2 class="display">El cuerpo es el hilo que conecta todo esto.</h2>
+<div class="about-cols">
+<p>
+Me formé en la Universitat de Lleida y hoy reparto el tiempo entre la clínica, las aulas de la USJ y la
+UdL, y la sala de disección. Trabajo siempre desde lo biopsicosocial, y digo solo lo que la evidencia
+respalda — también cuando lo cómodo sería simplificar.
+</p>
+<p>
+De ahí salen los demás proyectos, no al revés. Cuando no estoy con esto, normalmente ando entrenando
+para alguna prueba de resistencia.
+</p>
+</div>
+</div>
+</section>
 
-  <section class="contact" id="redes">
-    <div class="wrap">
-      <div class="contact-head">
-        <span class="mono">Sígueme</span>
-        <h2 class="display">También ando por aquí.</h2>
-      </div>
-      <div class="contact-rows">
-        <a class="contact-row" href="https://www.instagram.com/pildorasanatomicas/" target="_blank" rel="noopener noreferrer">
-          <span class="name display">Instagram</span>
-          <span class="desc">Anatomía, mitos y casos clínicos</span>
-          <span class="arrow">↗</span>
-        </a>
-        <a class="contact-row" href="https://www.youtube.com/@Pildorasanatomicas" target="_blank" rel="noopener noreferrer">
-          <span class="name display">YouTube</span>
-          <span class="desc">Contenido en vídeo</span>
-          <span class="arrow">↗</span>
-        </a>
-        <a class="contact-row" href="https://pildorasanatomicas.es" target="_blank" rel="noopener noreferrer">
-          <span class="name display">Píldoras Anatómicas</span>
-          <span class="desc">La newsletter y la web</span>
-          <span class="arrow">↗</span>
-        </a>
-        <a class="contact-row" href="https://www.linkedin.com/in/danielsanjuansanchez/" target="_blank" rel="noopener noreferrer">
-          <span class="name display">LinkedIn</span>
-          <span class="desc">Trayectoria profesional y académica</span>
-          <span class="arrow">↗</span>
-        </a>
-      </div>
-    </div>
-  </section>
+<section class="contact" id="redes">
+<div class="wrap">
+<div class="contact-head">
+<span class="mono">Sígueme</span>
+<h2 class="display">También ando por aquí.</h2>
+</div>
+<div class="contact-rows">
+<a class="contact-row" href="https://www.instagram.com/pildorasanatomicas/" target="_blank" rel="noopener noreferrer">
+<span class="name display">Instagram</span>
+<span class="desc">Anatomía, mitos y casos clínicos</span>
+<span class="arrow">↗</span>
+</a>
+<a class="contact-row" href="https://www.youtube.com/@Pildorasanatomicas" target="_blank" rel="noopener noreferrer">
+<span class="name display">YouTube</span>
+<span class="desc">Contenido en vídeo</span>
+<span class="arrow">↗</span>
+</a>
+<a class="contact-row" href="https://pildorasanatomicas.es" target="_blank" rel="noopener noreferrer">
+<span class="name display">Píldoras Anatómicas</span>
+<span class="desc">La newsletter y la web</span>
+<span class="arrow">↗</span>
+</a>
+<a class="contact-row" href="https://www.linkedin.com/in/danielsanjuansanchez/" target="_blank" rel="noopener noreferrer">
+<span class="name display">LinkedIn</span>
+<span class="desc">Trayectoria profesional y académica</span>
+<span class="arrow">↗</span>
+</a>
+</div>
+</div>
+</section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <span class="mono">Dani Sanjuán</span>
-    <span class="mono">danisanjuan.com</span>
-    <span class="mono">© 2026</span>
-  </div>
+<div class="wrap">
+<span class="mono">Dani Sanjuán</span>
+<span class="mono">danisanjuan.com</span>
+<span class="mono">© 2026</span>
+</div>
 </footer>
 
 </body>
